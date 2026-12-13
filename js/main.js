@@ -35,6 +35,29 @@ if (toggle) {
     resetMenu();
 }
 
+// Behold browserens egne kontroller som fallback uden JavaScript.
+const player = document.querySelector('[data-player]');
+
+if (player) {
+    const video = player.querySelector('video');
+    const play = player.querySelector('button');
+    video.controls = false;
+    play.hidden = false;
+
+    play.addEventListener('click', () => {
+        play.hidden = true;
+        video.controls = true;
+        video.focus();
+        video.play().catch(() => {
+            if (video.error) {
+                const download = video.querySelector('a');
+                video.replaceWith(download);
+                download.focus();
+            }
+        });
+    });
+}
+
 // Hvert galleri har sit eget indeks og kan aktiveres med Enter og mellemrum.
 document.querySelectorAll('[data-slideshow]').forEach(gallery => {
     const button = gallery.querySelector('button');

@@ -295,6 +295,61 @@ address a {
 .slideshow img[hidden], .slideshow:has(:disabled) figcaption { display: none; }
 .slideshow figcaption { font-size: 0.875rem; }
 
+/* Videolab beholder coverets format, også når filmen afspilles. */
+.video-player {
+    position: relative;
+    aspect-ratio: 564 / 372;
+}
+
+.video-player video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: var(--color-text);
+}
+
+.video-player button {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+}
+
+.video-player button[hidden] { display: none; }
+
+.video-player button::before, .video-player > a {
+    display: grid;
+    place-items: center;
+    color: var(--color-background);
+    background: rgb(40 36 32 / 72%);
+    border-radius: 50%;
+}
+
+.video-player button::before {
+    content: "";
+    width: clamp(3rem, 5vw, 4rem);
+    aspect-ratio: 1;
+}
+
+.video-player button::after {
+    content: "";
+    position: absolute;
+    margin-left: 0.25rem;
+    border-block: 0.625rem solid transparent;
+    border-left: 1rem solid var(--color-background);
+}
+
+.video-player > a {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 44px;
+    height: 44px;
+}
+
+.video-player video[controls] + button[hidden] + a { display: none; }
+
 @media (min-width: 768px) {
     .site-header::after, .site-footer::before {
         content: "";

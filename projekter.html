@@ -53,12 +53,21 @@
                 <p>02/Videolab</p>
                 <h2>Stemningsskabende teaservideo</h2>
             </header>
-            <figure class="slideshow" data-slideshow>
-                <button disabled aria-label="Vis næste billede fra Stemningsskabende teaservideo">
-                    <img src="assets/images/teaser.png" alt="Tre kvinder på en sti ved vandet" width="564" height="372" loading="lazy">
-                    <img src="assets/images/storyboard.png" alt="Storyboard med skitser af videoens scener" width="1572" height="876" loading="lazy">
-                </button>
-                <figcaption>Klik på billedet for at se mere</figcaption>
+            <figure class="slideshow">
+                <div class="video-player" data-player>
+                    <video controls playsinline preload="none" poster="assets/images/teaser.png"
+                        src="assets/videos/teaservideo.mp4" aria-label="Videolab – stemningsskabende teaservideo">
+                        <a href="assets/videos/teaservideo.mp4">Hent teaservideoen</a>
+                    </video>
+                    <button hidden type="button" aria-label="Afspil teaservideoen"></button>
+                    <a href="assets/images/storyboard.png" aria-label="Vis storyboard til teaservideoen" title="Vis storyboard">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true">
+                            <rect x="2" y="3" width="16" height="14" rx="1"/>
+                            <path d="M10 3v14M2 10h16"/>
+                        </svg>
+                    </a>
+                </div>
+                <figcaption>Klik på billedet for at afspille videoen</figcaption>
             </figure>
             <div>
                 <p>I dette projekt var formålet at skabe en stemningsskabende teaservideo, hvor der var fokus på at kombinere teknologier &amp; medier inden for en kort tidsramme.</p>
