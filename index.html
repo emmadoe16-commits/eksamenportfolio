@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Emma Døssing | Portfolio</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&amp;family=DM+Sans:wght@400&amp;display=swap">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#main">Gå til hovedindhold</a>
+    <!-- Fælles header og navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html">Emma Døssing</a>
+            <nav aria-label="Hovednavigation">
+                <button hidden data-menu-toggle aria-controls="navigation" aria-expanded="false" aria-label="Åbn menu"></button>
+                <ul id="navigation">
+                    <li><a href="index.html" aria-current="page">Forside</a></li>
+                    <li><a href="om-mig.html">Om mig</a></li>
+                    <li><a href="projekter.html">Projekter</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-home" id="main">
+        <!-- Introduktion -->
+        <section class="hero">
+            <div>
+                <p class="eyebrow">Multimediedesignerstuderende</p>
+                <h1>Kreativt sind.<br>Klar retning.</h1>
+                <p>Med sans for æstetik, struktur og visuel kommunikation</p>
+            </div>
+            <div class="device">
+                <img src="assets/images/macbook.png" width="1440" height="936" alt="">
+                <div class="screen" data-screen>
+                    <span>EMMA DØSSING</span>
+                    <div class="words">
+                        <span>Identitet.</span>
+                        <span>Kreativitet.</span>
+                        <span>Æstetik.</span>
+                        <span>Strategi.</span>
+                    </div>
+                    <span>MIT KREATIVE UNIVERS</span>
+                    <button hidden data-pause aria-label="Sæt animation på pause"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="profile">
+            <div>
+                <h2>Personen bag det kreative:</h2>
+                <p>Jeg er multimediedesignerstuderende med en meget stor interesse for content creation, visuel kommunikation &amp; branding.<br>Som person er jeg kreativ, struktureret &amp; har en moderne &amp; minimalistisk tilgang til mit design.</p>
+            </div>
+            <img src="assets/images/portrait.jpg" alt="Portræt af Emma Døssing" width="900" height="1200" loading="lazy">
+        </section>
+
+        <!-- Genveje -->
+        <section class="cta-grid">
+            <h2>Læs mere om</h2>
+            <div class="cta-card">
+                <img src="assets/images/emma.jpg" alt="Emma med sin hund på en trappe" width="1200" height="1200" loading="lazy">
+                <a class="button" href="om-mig.html">Om mig</a>
+            </div>
+            <div class="cta-card">
+                <img src="assets/images/projects.jpg" alt="Designarbejde på en bærbar computer" width="675" height="1200" loading="lazy">
+                <a class="button" href="projekter.html">Projekter</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Kontakt og sociale medier -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <h2>Lad os skabe noget sammen</h2>
+                <address>
+                    <a href="mailto:emmadoe16@gmail.com">
+                        <img src="assets/icons/email.svg" alt="" width="22" height="22">
+                        emmadoe16@gmail.com
+                    </a>
+                </address>
+            </div>
+            <div class="socials">
+                <img src="assets/icons/instagram.svg" alt="Instagram" width="36" height="36">
+                <img src="assets/icons/facebook.svg" alt="Facebook" width="36" height="36">
+                <img src="assets/icons/linkedin.svg" alt="LinkedIn" width="36" height="36">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
