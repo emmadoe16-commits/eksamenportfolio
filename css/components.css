@@ -94,8 +94,24 @@ address a {
     justify-content: start;
 }
 
-.socials { gap: 0.625rem; }
-.socials img { filter: grayscale(1); width: clamp(1.25rem, 3vw, 2.25rem); }
+.socials {
+    gap: 0.25rem;
+    margin-right: 8%;
+}
+
+.socials a {
+    position: relative;
+}
+
+/* Udvid trykfladen uden at flytte ikonerne. */
+.socials a::after {
+    content: "";
+    position: absolute;
+    inset: -0.75rem -0.125rem;
+}
+
+.socials a:hover { opacity: 0.8; }
+.socials img { width: 0.9375rem; }
 
 /* Genveje */
 .button {
@@ -246,8 +262,20 @@ address a {
 }
 
 .project + .project { border-top: var(--line); }
-.project h2 { font-size: var(--subtitle); }
-.project header p { font: var(--subtitle)/1.4 var(--serif); }
+
+.project header p {
+    color: var(--color-surface);
+    font: var(--regular) clamp(1rem, 1.4vw, 1.25rem)/1.5625rem var(--serif);
+}
+
+.project h2 {
+    font-size: clamp(1rem, 1.67vw, 1.5rem);
+    line-height: 1.5625rem;
+}
+
+@media (prefers-contrast: more) {
+    .project header p { color: var(--color-text); }
+}
 
 .project small, .slideshow figcaption {
     display: block;
@@ -280,7 +308,13 @@ address a {
     nav ul { gap: clamp(2rem, 6vw, 6rem); }
     .footer-inner { padding-block: 2rem; font-size: inherit; }
     address { font-size: 1rem; }
-    .socials { gap: 2.5rem; }
+    .socials {
+        gap: min(2.43vw, 2.1875rem);
+        margin-right: 3.5%;
+    }
+
+    .socials img { width: min(3.5vw, 2.5rem); }
+    .socials a:last-child img { width: min(3.0625vw, 2.1875rem); }
 
     .hero, .profile {
         flex-direction: row;

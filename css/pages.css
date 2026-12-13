@@ -14,37 +14,54 @@
     margin-block: 3rem;
 }
 
+.education {
+    grid-auto-rows: 1fr;
+    font-size: 1rem;
+}
+
 .education li {
     display: grid;
-    align-content: start;
-    gap: 1rem;
+    grid-template-rows: auto 1fr auto;
+    width: 100%;
+    aspect-ratio: 255 / 156;
+    padding: 3%;
     background: var(--color-surface);
-    padding: 1rem;
     line-height: var(--leading);
     container-type: inline-size;
 }
 
 .education li:first-child {
     background: var(--color-text);
-    color: var(--color-button-text);
+    color: var(--color-surface);
 }
+
+.education small { font-size: 0.875rem; }
 
 .education p {
-    font-size: 15cqw;
-    margin-top: 1rem;
+    align-self: center;
+    margin-left: 4%;
+    font-size: min(15cqw, 4rem);
 }
 
-.skills { counter-reset: skill; }
+.skills {
+    counter-reset: skill;
+    row-gap: 0;
+}
 
 .skills li {
-    border-block: var(--line);
-    padding-block: 1rem;
+    border-top: var(--line);
+    padding-block: 0.625rem 1.5rem;
+}
+
+.skills li:last-child { border-bottom: var(--line); }
+
+.skills li::before, .skills h3 {
+    font: var(--regular) clamp(1rem, 2.23vw, 2rem)/var(--leading) var(--serif);
 }
 
 .skills li::before {
     counter-increment: skill;
     content: counter(skill, decimal-leading-zero);
-    font: var(--subtitle)/var(--leading) var(--serif);
 }
 
 .skills h3 { margin-bottom: 0.5rem; }
@@ -65,10 +82,34 @@
         margin-block: 4rem;
     }
 
-    .education li { aspect-ratio: 0.59; }
-    .education p { margin-block: 38% 12%; }
-    .skills { margin-top: 8rem; }
-    .skills li { min-height: 12rem; }
+    .education { font-size: inherit; }
+
+    .education li {
+        aspect-ratio: 418 / 521;
+        padding: 3.35%;
+        grid-template-rows: 33% 29% auto;
+    }
+
+    .education p {
+        align-self: start;
+        font-size: min(16.4cqw, 4rem);
+    }
+
+    .education li:last-child p {
+        margin-left: 0;
+        font-size: min(15.6cqw, 4rem);
+    }
+
+    .education li:first-child div { margin-left: 6.7%; }
+
+    .skills {
+        margin-top: 8rem;
+        grid-auto-rows: minmax(min(16.2vw, 14.5625rem), auto);
+    }
+
+    .skills h3 { font-size: var(--subtitle); }
+    .skills li:nth-last-child(2) { border-bottom: var(--line); }
+    .skills p { line-height: 2; }
 }
 
 @media (min-width: 992px) {
